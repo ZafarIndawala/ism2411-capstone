@@ -348,9 +348,10 @@ plt.savefig("charts/late_payment_rate.png")
 plt.show()
 
 # Finding:
-# Replace after running:
-# The payment term with the highest percentage had the
-# greatest risk of late payment.
+# Net 15 invoices had the highest late-payment rate at 51.60%.
+# Net 30 invoices had a late-payment rate of 27.71%, while
+# Net 60 invoices had the lowest late-payment rate at 25.02%.
+# Shorter payment terms appear to be associated with more late payments.
 
 
 print("\n--- Phase 9: Monthly Spending Trend ---")
@@ -389,9 +390,9 @@ plt.savefig("charts/monthly_spending.png")
 plt.show()
 
 # Finding:
-# Replace after running:
-# Identify the month with the highest spending and
-# the month with the lowest spending.
+# January had the highest spending at $2,823,170.44, while
+# July had the lowest spending at $1,227,358.14.
+# Spending was strongest at the beginning and end of the year.
 
 
 print("\n--- Phase 10: Save Clean Data ---")
