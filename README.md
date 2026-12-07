@@ -76,5 +76,4 @@ I used Copilot to help create tables, organize the project structure, troublesho
 ## Video Presentation
 
 YouTube Link:
-
-PASTE_YOUR_LINK_HERE
+https://www.youtube.com/watch?v=ZYjGWSdZFw0
